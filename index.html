@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gardens | Premium Gardening Boxes & Advice</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://cdn-icons-png.flaticon.com/512/2160/2160372.png">
+</head>
+<body>
+
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-leaf"></i>
+                    <span>Gardens</span>
+                </a>
+                
+                <button class="menu-toggle" aria-label="Toggle navigation menu">
+                    <span class="hamburger"></span>
+                </button>
+                
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#boxes" class="nav-link">Boxes</a></li>
+                    <li class="nav-item"><a href="#garden-hub" class="nav-link">Garden Hub</a></li>
+                    <li class="nav-item"><a href="#activities" class="nav-link">Activities</a></li>
+                    <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="btn btn-secondary" id="theme-toggle" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a href="#contact" class="btn btn-primary">Get Started</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider" id="main-content">
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide active">
+                    <div class="slide-content">
+                        <h1 class="slide-title">Cultivate Your Green Paradise</h1>
+                        <p class="slide-description">Premium gardening boxes delivered to your door across Europe, Asia, Africa & New Zealand</p>
+                        <a href="#boxes" class="btn btn-primary btn-large">Explore Boxes</a>
+                    </div>
+                    <div class="slide-image" style="background-image: url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');"></div>
+                </div>
+                
+                <div class="slide">
+                    <div class="slide-content">
+                        <h2 class="slide-title">Perfect for Beginners & Experts</h2>
+                        <p class="slide-description">Monthly checklists, greenhouse tips, and expert advice tailored to your region</p>
+                        <a href="#garden-hub" class="btn btn-primary btn-large">Get Gardening Tips</a>
+                    </div>
+                    <div class="slide-image" style="background-image: url('https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');"></div>
+                </div>
+                
+                <div class="slide">
+                    <div class="slide-content">
+                        <h2 class="slide-title">Custom Corporate Subscriptions</h2>
+                        <p class="slide-description">Unique gift solutions for businesses with personalized gardening experiences</p>
+                        <a href="#contact" class="btn btn-primary btn-large">Request Custom Quote</a>
+                    </div>
+                    <div class="slide-image" style="background-image: url('https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');"></div>
+                </div>
+            </div>
+            
+            <div class="slider-controls">
+                <button class="slider-btn prev" aria-label="Previous slide">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+                <button class="slider-btn next" aria-label="Next slide">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Boxes Section -->
+        <section class="section boxes-section" id="boxes">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Subscription Boxes</h2>
+                    <p class="section-subtitle">Curated gardening experiences delivered seasonally</p>
+                </div>
+                
+                <div class="boxes-grid">
+                    <div class="box-card">
+                        <div class="box-image">
+                            <img src="data:image/jpeg;base64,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" alt="Oddbox with wonky vegetables"> alt="Oddbox with wonky vegetables">
+                        </div>
+                        <div class="box-content">
+                            <h3 class="box-title">Oddbox</h3>
+                            <p class="box-description">Wonky vegetables rejected by supermarkets with weekly deliveries</p>
+                            <ul class="box-features">
+                                <li><i class="fas fa-check"></i> Weekly vegetable deliveries</li>
+                                <li><i class="fas fa-check"></i> Seasonal seeds included</li>
+                                <li><i class="fas fa-check"></i> Exclusive gardening blog access</li>
+                                <li><i class="fas fa-check"></i> Perfect for reducing food waste</li>
+                            </ul>
+                            <div class="box-footer">
+                                <a href="#contact" class="btn btn-outline">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="box-card">
+                        <div class="box-image">
+                            <img src="https://images.unsplash.com/photo-1464454709131-ffd692591ee5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Flourish box with gardening tools">
+                        </div>
+                        <div class="box-content">
+                            <h3 class="box-title">Flourish</h3>
+                            <p class="box-description">Four premium boxes per year with everything you need to thrive</p>
+                            <ul class="box-features">
+                                <li><i class="fas fa-check"></i> Four seasonal boxes annually</li>
+                                <li><i class="fas fa-check"></i> Seeds with biodegradable trays</li>
+                                <li><i class="fas fa-check"></i> Watering can & gardening tools</li>
+                                <li><i class="fas fa-check"></i> Handmade cruelty-free soap</li>
+                            </ul>
+                            <div class="box-footer">
+                                <a href="#contact" class="btn btn-outline">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="box-card">
+                        <div class="box-image">
+                            <img src="https://images.unsplash.com/photo-1598880940080-ff9a29891b85?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Cottage box with wildflowers">
+                        </div>
+                        <div class="box-content">
+                            <h3 class="box-title">Cottage</h3>
+                            <p class="box-description">Monthly wildflower experience for the romantic gardener</p>
+                            <ul class="box-features">
+                                <li><i class="fas fa-check"></i> Monthly themed boxes</li>
+                                <li><i class="fas fa-check"></i> Wildflower seed collections</li>
+                                <li><i class="fas fa-check"></i> Illustrated fact cards</li>
+                                <li><i class="fas fa-check"></i> Seed markers & natural twine</li>
+                            </ul>
+                            <div class="box-footer">
+                                <a href="#contact" class="btn btn-outline">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="custom-box">
+                    <div class="custom-content">
+                        <h3>Custom Corporate Boxes</h3>
+                        <p>Tailored gardening solutions for corporate gifts, events, and employee wellness programs. Contact us to create your unique subscription.</p>
+                        <a href="#contact" class="btn btn-primary">Request Custom Quote</a>
+                    </div>
+                    <div class="custom-image">
+                        <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Custom corporate gardening box">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Garden Hub Section -->
+        <section class="section hub-section" id="garden-hub">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Garden Hub</h2>
+                    <p class="section-subtitle">Your complete gardening resource center</p>
+                </div>
+                
+                <div class="hub-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="beginner">For Beginners</button>
+                    <button class="filter-btn" data-filter="expert">For Experts</button>
+                    <button class="filter-btn" data-filter="seasonal">Seasonal</button>
+                    <button class="filter-btn" data-filter="regional">Regional</button>
+                </div>
+                
+                <div class="hub-content">
+                    <div class="hub-card" data-category="beginner seasonal">
+                        <div class="hub-icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <h3>Monthly Gardening Checklist</h3>
+                        <p>Never miss important gardening tasks with our region-specific monthly guides.</p>
+                        <a href="#" class="hub-link">View Checklist <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="hub-card" data-category="expert">
+                        <div class="hub-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3>Greenhouse Tips</h3>
+                        <p>Advanced techniques for year-round growing and maximizing your greenhouse potential.</p>
+                        <a href="#" class="hub-link">Explore Tips <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="hub-card" data-category="beginner">
+                        <div class="hub-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Garden Maintenance</h3>
+                        <p>Essential maintenance schedules and troubleshooting guides for common garden issues.</p>
+                        <a href="#" class="hub-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="hub-card" data-category="regional">
+                        <div class="hub-icon">
+                            <i class="fas fa-globe-africa"></i>
+                        </div>
+                        <h3>Regional Guides</h3>
+                        <p>Tailored advice for gardening in Europe, Asia, Africa, and New Zealand climates.</p>
+                        <a href="#" class="hub-link">Find Your Region <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="hub-card" data-category="seasonal">
+                        <div class="hub-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h3>Seasonal Surveys</h3>
+                        <p>Participate in our community surveys and help shape future gardening content.</p>
+                        <a href="#" class="hub-link">Take Survey <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="hub-card" data-category="expert seasonal">
+                        <div class="hub-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <h3>Online Advice Talks</h3>
+                        <p>Live Q&A sessions with gardening experts. Next session: Composting Masterclass.</p>
+                        <a href="#" class="hub-link">Register Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section class="section activities-section" id="activities">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Gardening Activities</h2>
+                    <p class="section-subtitle">Engage with our community and enhance your gardening journey</p>
+                </div>
+                
+                <div class="activities-grid">
+                    <div class="activity-card">
+                        <div class="activity-image">
+                            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Plant diary and progress notes">
+                        </div>
+                        <div class="activity-content">
+                            <h3>Plant Diary</h3>
+                            <p>Track your garden's progress with our digital plant diary and growth monitoring tools.</p>
+                            <a href="#" class="btn btn-outline">Start Your Diary</a>
+                        </div>
+                    </div>
+                    
+                    <div class="activity-card">
+                        <div class="activity-image">
+                            <img src="https://images.unsplash.com/photo-1551963831-b3b1ca40c98e?ixlib=rb-4.0.3&auto=format&fit=crop&w-600&q=80" alt="Photographic competitions">
+                        </div>
+                        <div class="activity-content">
+                            <h3>Photo Competitions</h3>
+                            <p>Enter our monthly photography contests and showcase your garden's beauty.</p>
+                            <a href="#" class="btn btn-outline">View Competition</a>
+                        </div>
+                    </div>
+                    
+                    <div class="activity-card">
+                        <div class="activity-image">
+                            <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Allotment jobs">
+                        </div>
+                        <div class="activity-content">
+                            <h3>Allotment Jobs</h3>
+                            <p>Weekly task lists and community allotment projects you can join.</p>
+                            <a href="#" class="btn btn-outline">Find Jobs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section testimonials-section" id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">What Our Gardeners Say</h2>
+                    <p class="section-subtitle">Real stories from our community across four continents</p>
+                </div>
+                
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-profile">
+                            <img src="c:\Users\DOPIK ELECTRONICS\OneDrive\Pictures\Screenshots\Screenshot 2025-11-29 121015.png" alt="B.Owen profile">
+                            <div class="profile-info">
+                                <h4><B class="Owen">Beginner Brenda</B></h4>
+                        
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"As a complete beginner, the Oddbox gave me the confidence to start growing my own food. The weekly guides made it so simple!"</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-profile">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Kwame Osei profile">
+                            <div class="profile-info">
+                                <h4>keen kevin</h4>
+                                <p>Urban Farmer, Accra</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"The regional guides for Africa transformed my rooftop garden. The climate-specific advice is invaluable for our unique conditions."</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-profile">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Mika Tanaka profile">
+                            <div class="profile-info">
+                                <h4>Corporate claire</h4>
+                                <p>Expert Gardener, Tokyo</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"The Flourish box's seasonal selections are always spot-on. The quality of seeds and tools is exceptional for the price point."</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">Quick answers to common gardening questions</p>
+                </div>
+                
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do I choose the right box for my gardening level?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We recommend Oddbox for complete beginners, Cottage for those with some experience, and Flourish for seasoned gardeners. Take our online quiz for personalized recommendations.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Do you ship to all regions including Africa?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! We ship throughout Europe, Asia, Africa, and New Zealand. Shipping times vary by region (7-14 days in Europe, 14-21 days to Asia/Africa). We adjust box contents for regional climate differences.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Can I customize a subscription box?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely! Custom boxes are available for corporate subscriptions and gifts. Contact our team at <strong>0796104122</strong> or use the form below to discuss your specific requirements.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What if I have gardening questions between deliveries?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>All subscribers get access to our Garden Hub with 24/7 resources, monthly live Q&A sessions with experts, and a community forum where you can ask questions and share experiences.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do you ensure plant safety during shipping?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We use specially designed packaging with climate control for live plants and secure containers for seeds. All shipments include detailed care instructions for arrival. Our guarantee covers any transit damage.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h2 class="section-title">Get in Touch</h2>
+                        <p class="contact-description">Ready to start your gardening journey? Contact us for personalized advice or custom subscription options.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>0796104122</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>info@gardens.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fas fa-globe"></i>
+                                <div>
+                                    <h4>Regions We Serve</h4>
+                                    <p>Europe • Asia • Africa • New Zealand</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="https://www.youtube.com" target="_blank" class="social-link" aria-label="Visit our YouTube channel">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="https://www.instagram.com" target="_blank" class="social-link" aria-label="Follow us on Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.facebook.com" target="_blank" class="social-link" aria-label="Like us on Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="https://www.pinterest.com" target="_blank" class="social-link" aria-label="Check our Pinterest">
+                                <i class="fab fa-pinterest"></i>
+                            </a>
+                            <a href="https://www.twitter.com" target="_blank" class="social-link" aria-label="Follow us on Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="region">Region *</label>
+                                <select id="region" name="region" required>
+                                    <option value="">Select your region</option>
+                                    <option value="europe">Europe</option>
+                                    <option value="asia">Asia</option>
+                                    <option value="africa">Africa</option>
+                                    <option value="newzealand">New Zealand</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="interest">Primary Interest</label>
+                                <select id="interest" name="interest">
+                                    <option value="">Select an option</option>
+                                    <option value="oddbox">Oddbox (Beginners)</option>
+                                    <option value="flourish">Flourish (Seasonal)</option>
+                                    <option value="cottage">Cottage (Monthly)</option>
+                                    <option value="corporate">Corporate/Group</option>
+                                    <option value="advice">Gardening Advice</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" rows="4"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                            <p class="form-note">We'll respond within 24 hours during business days.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-leaf"></i>
+                        <span>Gardens</span>
+                    </a>
+                    <p class="footer-description">Premium gardening boxes and expert advice for enthusiasts across four continents.</p>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com" target="_blank" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://www.pinterest.com" target="_blank" aria-label="Pinterest">
+                            <i class="fab fa-pinterest"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Our Boxes</h4>
+                    <ul class="footer-links">
+                        <li><a href="#boxes">Oddbox</a></li>
+                        <li><a href="#boxes">Flourish</a></li>
+                        <li><a href="#boxes">Cottage</a></li>
+                        <li><a href="#boxes">Custom Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#garden-hub">Garden Hub</a></li>
+                        <li><a href="#activities">Activities</a></li>
+                        <li><a href="#">Plant Diary</a></li>
+                        <li><a href="#">Seasonal Guides</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">About Gardens</a></li>
+                        <li><a href="#">Regional Offices</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Gardens. All rights reserved. Serving gardeners in Europe, Asia, Africa, and New Zealand.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Accessibility Statement</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
